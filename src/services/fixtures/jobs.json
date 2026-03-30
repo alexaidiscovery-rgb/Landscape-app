@@ -1,0 +1,170 @@
+[
+  {
+    "id": "job-riverside",
+    "name": "Riverside Commons Spring Refresh",
+    "clientName": "Verdant Property Mgmt",
+    "propertyType": "Commercial campus",
+    "acreage": 3.2,
+    "captureMode": "Guided walk (phone LiDAR)",
+    "requestedServices": ["Mulch & bed redefine", "Seasonal color", "Lighting install"],
+    "notes": "Need LiDAR pass for berm along building B. Highlight ADA ramp transitions.",
+    "createdAt": "2026-03-25T14:32:00Z",
+    "updatedAt": "2026-03-27T17:10:00Z",
+    "status": "processing",
+    "coverage": {
+      "capturedPercent": 82,
+      "missingAreas": ["North parking islands", "Courtyard bioswale"]
+    },
+    "requiredMedia": [
+      "North, south, east, west anchor shots",
+      "50% overlap video sweep",
+      "Calibration marker or tape pull",
+      "Optional LiDAR depth pass"
+    ],
+    "mediaTasks": [
+      {
+        "id": "task-1",
+        "label": "Guided walk sweep",
+        "status": "uploaded",
+        "owner": "Alex"
+      },
+      {
+        "id": "task-2",
+        "label": "Courtyard LiDAR pass",
+        "status": "pending",
+        "owner": "Alex",
+        "notes": "Need daylight"
+      },
+      {
+        "id": "task-3",
+        "label": "North lot anchor photos",
+        "status": "uploaded",
+        "owner": "Casey"
+      }
+    ],
+    "measurementSummary": {
+      "turfSqFt": 118400,
+      "bedSqFt": 32890,
+      "hardscapeLinearFt": 1420,
+      "mulchCubicYd": 410,
+      "plantCount": 865,
+      "confidence": "medium",
+      "lastProcessedAt": "2026-03-27T16:45:00Z",
+      "processingEtaMinutes": 9
+    },
+    "proposalSummary": {
+      "id": "prop-8831",
+      "jobId": "job-riverside",
+      "totalValue": 184750,
+      "grossMarginPct": 0.42,
+      "status": "draft",
+      "expiresOn": "2026-04-05",
+      "deliverables": [
+        "Mulch top-up 3\"",
+        "Seasonal color rotation",
+        "Path lighting upgrade"
+      ],
+      "source": "auto"
+    },
+    "nextAction": "Finish LiDAR pass for courtyard to unlock high-confidence BOM."
+  },
+  {
+    "id": "job-hawthorne",
+    "name": "Hawthorne HOA Enhancement",
+    "clientName": "Hawthorne HOA Board",
+    "propertyType": "HOA / multifamily",
+    "acreage": 5.4,
+    "captureMode": "Phone photos + cloud only",
+    "requestedServices": ["Irrigation audit", "Lighting install"],
+    "notes": "Clubhouse retaining wall to be captured with reference tape.",
+    "createdAt": "2026-03-20T11:12:00Z",
+    "updatedAt": "2026-03-27T13:40:00Z",
+    "status": "ready",
+    "coverage": {
+      "capturedPercent": 96,
+      "missingAreas": []
+    },
+    "requiredMedia": [
+      "North, south, east, west anchor shots",
+      "50% overlap video sweep",
+      "Calibration marker or tape pull",
+      "Optional LiDAR depth pass"
+    ],
+    "mediaTasks": [
+      {
+        "id": "task-4",
+        "label": "Anchor photos",
+        "status": "uploaded",
+        "owner": "Mia"
+      },
+      {
+        "id": "task-5",
+        "label": "Clubhouse depth markers",
+        "status": "uploaded",
+        "owner": "Mia"
+      }
+    ],
+    "measurementSummary": {
+      "turfSqFt": 206780,
+      "bedSqFt": 45880,
+      "hardscapeLinearFt": 1940,
+      "mulchCubicYd": 630,
+      "plantCount": 1640,
+      "confidence": "high",
+      "lastProcessedAt": "2026-03-26T22:05:00Z"
+    },
+    "proposalSummary": {
+      "id": "prop-8810",
+      "jobId": "job-hawthorne",
+      "totalValue": 248900,
+      "grossMarginPct": 0.38,
+      "status": "sent",
+      "expiresOn": "2026-04-01",
+      "deliverables": [
+        "Irrigation retrofits",
+        "LED lighting upgrade",
+        "Entry seasonal color"
+      ],
+      "source": "manual"
+    },
+    "nextAction": "Follow up on sent proposal before expiry."
+  },
+  {
+    "id": "job-lakeside",
+    "name": "Lakeside Retail Pad Refresh",
+    "clientName": "Horizon Retail Partners",
+    "propertyType": "Retail pad",
+    "acreage": 1.1,
+    "captureMode": "Drone / aerial upload",
+    "requestedServices": ["Mulch & bed redefine", "Turf renovation"],
+    "notes": "Need drone capture once permit clears (expected Monday).",
+    "createdAt": "2026-03-27T12:05:00Z",
+    "updatedAt": "2026-03-27T17:00:00Z",
+    "status": "awaiting-upload",
+    "coverage": {
+      "capturedPercent": 38,
+      "missingAreas": ["Drive-through queue", "Rear service yard"]
+    },
+    "requiredMedia": [
+      "North, south, east, west anchor shots",
+      "50% overlap video sweep",
+      "Calibration marker or tape pull",
+      "Optional LiDAR depth pass"
+    ],
+    "mediaTasks": [
+      {
+        "id": "task-6",
+        "label": "Anchor photos",
+        "status": "pending",
+        "owner": "Drew"
+      },
+      {
+        "id": "task-7",
+        "label": "Drone orthos",
+        "status": "pending",
+        "owner": "Drew"
+      }
+    ],
+    "nextAction": "Schedule drone capture once city permit is received."
+  }
+]
